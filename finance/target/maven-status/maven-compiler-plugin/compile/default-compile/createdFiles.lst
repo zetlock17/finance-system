@@ -1,0 +1,16 @@
+finance\service\WalletServiceImpl.class
+finance\exception\ValidationException.class
+finance\model\Operation.class
+finance\storage\InMemoryStorage.class
+finance\exception\InsufficientFundsException.class
+finance\model\Account.class
+finance\model\Income.class
+finance\storage\Storage.class
+finance\exception\AccountNotEmptyException.class
+finance\exception\AccountNotFoundException.class
+finance\service\WalletService.class
+finance\ui\ConsoleUI.class
+finance\model\Transfer.class
+finance\exception\FinanceException.class
+finance\model\Expense.class
+finance\App.class
